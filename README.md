@@ -1,6 +1,7 @@
 # 👋 Olá! Eu sou Emanuel Valadares
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas**
+🎓 Formado em **Análise e Desenvolvimento de Sistemas**
+🎓 Cursando Engenharia de Computação
 💻 Desenvolvedor em formação
 🐍 **Python** | C | HTML
 🤖 Interesse em **Inteligência Artificial**
